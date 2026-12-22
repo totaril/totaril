@@ -1,16 +1,17 @@
-## Hi there 👋
+# Привет, я TotarialCode 👋
 
-<!--
-**totaril/totaril** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Junior веб-разработчик · 3D-моделлер · студент**
 
-Here are some ideas to get you started:
+Работаю с PHP и Python, использовал Flask. Занимаюсь 3D-моделированием в Blender.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Инструменты
+
+- **Разработка:** PHP, Python, Flask, Laravel
+- **Учебная практика:** Django, Tkinter, ООП в PHP
+- **3D:** Blender
+
+## Учебные работы
+
+- [PR_9](https://github.com/totaril/PR_9) — PHP и ООП: интерфейсы, абстрактные классы и трейты.
+- [pr_03-01](https://github.com/totaril/pr_03-01) — практические задания на PHP и результаты выполнения.
+- [GorbatenkoPR5](https://github.com/totaril/GorbatenkoPR5) — стрелочные и анонимные функции в PHP.
