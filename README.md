@@ -21,5 +21,5 @@
 [GorbatenkoPR5](https://github.com/totaril/GorbatenkoPR5) — стрелочные и анонимные функции в PHP.
 
 ## 📊 GitHub в цифрах
-![Статистика GitHub](https://github-readme-stats.vercel.app/api?username=totaril&show_icons=true&theme=tokyonight&hide_border=true)
-![Серия активности GitHub](https://streak-stats.demolab.com?user=totaril&theme=tokyonight&hide_border=true)
+![Статистика GitHub](https://github-readme-stats.vercel.app/api?username=totaril&show_icons=true&theme=tokyonight&hide_border=true&locale=ru)
+![Серия активности GitHub](https://streak-stats.demolab.com?user=totaril&theme=tokyonight&hide_border=true&locale=ru)
